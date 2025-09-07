@@ -1,0 +1,89 @@
+.login-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left panel */
+.left-panel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background-color: #fafafa;
+}
+
+.left-panel img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Right panel */
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 60px;
+  background-color: #fff;
+}
+
+.login-title {
+  font-weight: 700;
+  font-size: clamp(24px, 5vw, 48px);
+  line-height: clamp(32px, 6vw, 58px);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-form input {
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.login-form button {
+  padding: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  background-color: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-form button:hover {
+  background-color: #4338ca;
+}
+
+.forgot-password {
+  text-align: center;
+  margin-top: 10px;
+  color: red;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* 📱 Mobile responsive */
+@media (max-width: 900px) {
+  .login-container {
+    flex-direction: column;
+  }
+  .left-panel {
+    display: none; /* mobile me image hide */
+  }
+  .right-panel {
+    width: 100%;
+    padding: 20px;
+  }
+}
